@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alert_orange">#FF6F00</color>
+    <color name="alert_red">#D32F2F</color>
+    <color name="cream_background">#FFF8E1</color>
+    <color name="earth_brown">#5D4037</color>
+    <color name="forest_green_dark">#003300</color>
+    <color name="forest_green_primary">#1B5E20</color>
+    <color name="leaf_green">#66BB6A</color>
+    <color name="sky_blue">#0288D1</color>
+    <string name="app_name">Karunya</string>
+    <string name="choose_language">Choose Language:</string>
+    <string name="english">English</string>
+    <string name="enter_mobile_number">Enter Mobile Number</string>
+    <string name="gcm_defaultSenderId" translatable="false">1064337289599</string>
+    <string name="google_api_key" translatable="false">AIzaSyAQo9hHpbnbSEGvUbKxcicTI4vsbNm_D6w</string>
+    <string name="google_app_id" translatable="false">1:1064337289599:android:2567d82c23014dd09c6a4a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAQo9hHpbnbSEGvUbKxcicTI4vsbNm_D6w</string>
+    <string name="google_storage_bucket" translatable="false">karunya-f5630.firebasestorage.app</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="karnataka_wildlife_app">Karnataka Wildlife App</string>
+    <string name="karunada_vanya">Karunada-Vanya</string>
+    <string name="project_id" translatable="false">karunya-f5630</string>
+    <string name="send_otp">SEND OTP</string>
+    <style name="Theme.Karunya" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/forest_green_primary</item>
+        <item name="android:statusBarColor">@color/forest_green_primary</item>
+    </style>
+</resources>

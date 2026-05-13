@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.karunada.vanya.app-merged_res-81:/drawable_tiger.jpg.flat",
+        "source": "com.karunada.vanya.app-main-83:/drawable/tiger.jpg"
+    },
+    {
+        "merged": "com.karunada.vanya.app-merged_res-81:/xml_data_extraction_rules.xml.flat",
+        "source": "com.karunada.vanya.app-main-83:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-merged_res-81:/xml_backup_rules.xml.flat",
+        "source": "com.karunada.vanya.app-main-83:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-merged_res-81:/drawable_lion.jpg.flat",
+        "source": "com.karunada.vanya.app-main-83:/drawable/lion.jpg"
+    },
+    {
+        "merged": "com.karunada.vanya.app-merged_res-81:/drawable_elephant.jpg.flat",
+        "source": "com.karunada.vanya.app-main-83:/drawable/elephant.jpg"
+    }
+]

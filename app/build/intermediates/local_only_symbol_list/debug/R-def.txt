@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color alert_orange
+color alert_red
+color cream_background
+color earth_brown
+color forest_green_dark
+color forest_green_primary
+color leaf_green
+color sky_blue
+drawable elephant
+drawable lion
+drawable tiger
+string app_name
+string choose_language
+string english
+string enter_mobile_number
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string kannada
+string karnataka_wildlife_app
+string karunada_vanya
+string project_id
+string send_otp
+style Theme.Karunya
+xml backup_rules
+xml data_extraction_rules

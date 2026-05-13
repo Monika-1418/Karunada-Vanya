@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.karunada.vanya.app-mergeDebugResources-79:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Monika\\.gradle\\caches\\transforms-3\\ae165b996051efc89dc0d530f8f2a532\\transformed\\material-1.11.0\\res\\values-h320dp-port-v13\\values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}

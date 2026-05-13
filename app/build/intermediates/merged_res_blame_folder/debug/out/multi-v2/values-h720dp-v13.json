@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.karunada.vanya.app-mergeDebugResources-79:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Monika\\.gradle\\caches\\transforms-3\\d9841f39ef21f8663c5d96671de74d50\\transformed\\appcompat-1.6.1\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

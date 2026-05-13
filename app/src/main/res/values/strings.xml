@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Karunya</string>
+    <string name="karunada_vanya">Karunada-Vanya</string>
+    <string name="karnataka_wildlife_app">Karnataka Wildlife App</string>
+    <string name="enter_mobile_number">Enter Mobile Number</string>
+    <string name="send_otp">SEND OTP</string>
+    <string name="choose_language">Choose Language:</string>
+    <string name="english">English</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+</resources>

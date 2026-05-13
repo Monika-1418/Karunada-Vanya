@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.karunada.vanya.app-mergeDebugResources-79:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Monika\\.gradle\\caches\\transforms-3\\d9841f39ef21f8663c5d96671de74d50\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
