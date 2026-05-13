@@ -22,18 +22,17 @@ import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.database.FirebaseDatabase
 import com.karunada.vanya.VanyaApplication
 import com.karunada.vanya.data.model.UserHistory
-import com.karunada.vanya.data.model.WikiHistory
 import com.karunada.vanya.data.model.WildlifeData
+import com.karunada.vanya.ui.components.VideoPlayer
 import com.karunada.vanya.ui.theme.ForestGreenPrimary
-import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AnimalDetailScreen(animalId: String?, navController: NavController) {
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
     var mediaPlayer by remember { mutableStateOf<MediaPlayer?>(null) }
 
+    // Mock data with a working video URL (using a sample video)
     val animal = WildlifeData(
         id = animalId ?: "1",
         nameEn = "BENGAL TIGER",
@@ -43,7 +42,8 @@ fun AnimalDetailScreen(animalId: String?, navController: NavController) {
         status = "Endangered",
         funFact = "Tigers are excellent swimmers and love water!",
         imageUrl = "🐅",
-        soundUrl = "tiger_roar.mp3"
+        soundUrl = "tiger_roar.mp3",
+        videoUrl = "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4"
     )
 
     // Record History
@@ -51,7 +51,6 @@ fun AnimalDetailScreen(animalId: String?, navController: NavController) {
         val uid = FirebaseAuth.getInstance().currentUser?.uid ?: return@LaunchedEffect
         val dbRef = FirebaseDatabase.getInstance().getReference("users/$uid/history/wiki/${animal.id}")
         
-        // Firebase
         dbRef.get().addOnSuccessListener { snapshot ->
             val existingCount = snapshot.child("viewCount").value as? Long ?: 0L
             val history = mapOf(
@@ -63,7 +62,6 @@ fun AnimalDetailScreen(animalId: String?, navController: NavController) {
             dbRef.setValue(history)
         }
 
-        // Room
         val app = context.applicationContext as VanyaApplication
         app.database.historyDao().insertHistory(
             UserHistory(
@@ -97,7 +95,7 @@ fun AnimalDetailScreen(animalId: String?, navController: NavController) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { },
+                title = { Text(text = animal.nameEn, fontSize = 18.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = { navController.popBackStack() }) {
                         Icon(Icons.Default.Close, contentDescription = "Close")
@@ -117,11 +115,22 @@ fun AnimalDetailScreen(animalId: String?, navController: NavController) {
                 .padding(padding)
                 .verticalScroll(rememberScrollState())
         ) {
-            Box(
-                modifier = Modifier.fillMaxWidth().height(250.dp).padding(16.dp),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(text = animal.imageUrl, fontSize = 120.sp)
+            // Video Section
+            if (animal.videoUrl.isNotEmpty()) {
+                Text(
+                    text = "🎥 EDUCATIONAL VIDEO",
+                    modifier = Modifier.padding(16.dp),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = ForestGreenPrimary
+                )
+                VideoPlayer(videoUrl = animal.videoUrl)
+            } else {
+                Box(
+                    modifier = Modifier.fillMaxWidth().height(250.dp).padding(16.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(text = animal.imageUrl, fontSize = 120.sp)
+                }
             }
 
             HorizontalDivider()

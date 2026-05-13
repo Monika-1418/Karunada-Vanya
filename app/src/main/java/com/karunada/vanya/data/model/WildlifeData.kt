@@ -15,5 +15,6 @@ data class WildlifeData(
     val funFact: String = "",
     val imageUrl: String = "",
     val soundUrl: String = "",
+    val videoUrl: String = "",
     val description: String = ""
 )
